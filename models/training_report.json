@@ -1,0 +1,929 @@
+{
+  "status": "ready",
+  "model_version": 1,
+  "training_clips": 30,
+  "total_clips": 30,
+  "counts": {
+    "good": 10,
+    "rotation": 10,
+    "arm": 10
+  },
+  "validation": {
+    "method": "Leave-one-clip-out; scaling and neighbor reference set refit within every fold. No frames from the held-out clip are used for its prediction.",
+    "accuracy": 0.9666666666666667,
+    "balanced_accuracy": 0.9666666666666667,
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        1,
+        0,
+        9
+      ]
+    ],
+    "labels": [
+      "Good technique",
+      "Limited rotation",
+      "Bending top arm"
+    ],
+    "categories": [
+      "good",
+      "rotation",
+      "arm"
+    ],
+    "evaluated_clips": 30,
+    "suggestion_coverage": 0.9333333333333333,
+    "suggestion_accuracy": 1.0,
+    "scope": "Exploratory performance on these clips only. Paddler/session independence is unknown.",
+    "predictions": [
+      {
+        "id": "arm-1",
+        "actual": "arm",
+        "predicted": "good",
+        "correct": false,
+        "status": "review",
+        "reason": "This movement is unlike the reference clips. A coach should review it before accepting a category.",
+        "scores": {
+          "good": 0.8051020858053785,
+          "rotation": 0.0,
+          "arm": 0.19489791419462146
+        }
+      },
+      {
+        "id": "arm-10",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.398444312303944,
+          "arm": 0.6015556876960559
+        }
+      },
+      {
+        "id": "arm-2",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.18975572065787483,
+          "rotation": 0.0,
+          "arm": 0.8102442793421253
+        }
+      },
+      {
+        "id": "arm-3",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "review",
+        "reason": "The reference matches disagree. Compare the examples and review the clip.",
+        "scores": {
+          "good": 0.18101885009855906,
+          "rotation": 0.3886616358453588,
+          "arm": 0.4303195140560822
+        }
+      },
+      {
+        "id": "arm-4",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.18343482172162992,
+          "rotation": 0.0,
+          "arm": 0.8165651782783699
+        }
+      },
+      {
+        "id": "arm-5",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.17809453808905362,
+          "arm": 0.8219054619109464
+        }
+      },
+      {
+        "id": "arm-6",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.0,
+          "arm": 1.0
+        }
+      },
+      {
+        "id": "arm-7",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.0,
+          "arm": 1.0
+        }
+      },
+      {
+        "id": "arm-8",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.40512686057107933,
+          "arm": 0.5948731394289206
+        }
+      },
+      {
+        "id": "arm-9",
+        "actual": "arm",
+        "predicted": "arm",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.3944405334221468,
+          "arm": 0.6055594665778532
+        }
+      },
+      {
+        "id": "good-1",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 1.0,
+          "rotation": 0.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "good-10",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.81326646246168,
+          "rotation": 0.0,
+          "arm": 0.18673353753832003
+        }
+      },
+      {
+        "id": "good-2",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 1.0,
+          "rotation": 0.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "good-3",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 1.0,
+          "rotation": 0.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "good-4",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 1.0,
+          "rotation": 0.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "good-5",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 1.0,
+          "rotation": 0.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "good-6",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.8257616070708319,
+          "rotation": 0.17423839292916804,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "good-7",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.7981873863785582,
+          "rotation": 0.0,
+          "arm": 0.20181261362144176
+        }
+      },
+      {
+        "id": "good-8",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.6141315156283677,
+          "rotation": 0.0,
+          "arm": 0.38586848437163235
+        }
+      },
+      {
+        "id": "good-9",
+        "actual": "good",
+        "predicted": "good",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.5983823441159118,
+          "rotation": 0.0,
+          "arm": 0.40161765588408804
+        }
+      },
+      {
+        "id": "rotation-1",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 1.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "rotation-10",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.8183894585649261,
+          "arm": 0.181610541435074
+        }
+      },
+      {
+        "id": "rotation-2",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 1.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "rotation-3",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 1.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "rotation-4",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.6034579671608411,
+          "arm": 0.396542032839159
+        }
+      },
+      {
+        "id": "rotation-5",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.5951147944294644,
+          "arm": 0.40488520557053553
+        }
+      },
+      {
+        "id": "rotation-6",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.5984841843466288,
+          "arm": 0.4015158156533713
+        }
+      },
+      {
+        "id": "rotation-7",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.6273287782509221,
+          "arm": 0.37267122174907796
+        }
+      },
+      {
+        "id": "rotation-8",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 1.0,
+          "arm": 0.0
+        }
+      },
+      {
+        "id": "rotation-9",
+        "actual": "rotation",
+        "predicted": "rotation",
+        "correct": true,
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips.",
+        "scores": {
+          "good": 0.0,
+          "rotation": 0.8223903812058764,
+          "arm": 0.17760961879412365
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Experimental comparison with a small labeled reference set, not a validated coaching diagnosis.",
+    "Performance on new paddlers, cameras, boats, or recording sessions has not been measured.",
+    "Shoulder turn is a monocular pose estimate; it is not a measured anatomical torso-rotation angle.",
+    "The higher wrist is used as a top-hand proxy. Occlusion and recovery can make that proxy inaccurate.",
+    "The model suggests at most one category per clip, even though limited rotation and arm bending can occur together."
+  ],
+  "rejected_clips": [],
+  "clips": [
+    {
+      "id": "arm-1",
+      "name": "Bending Top arm 1",
+      "filename": "Bending Top arm 1.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 0.89,
+        "frames_analyzed": 100,
+        "frames_detected": 89,
+        "duration": 39.0,
+        "elbow_left_median": 130.21,
+        "elbow_right_median": 167.59,
+        "rotation_range": 21.54992032441254
+      }
+    },
+    {
+      "id": "arm-10",
+      "name": "Bending Top arm 10",
+      "filename": "Bending Top arm 10.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 44.0,
+        "elbow_left_median": 124.475,
+        "elbow_right_median": 173.45999999999998,
+        "rotation_range": 21.066219665621915
+      }
+    },
+    {
+      "id": "arm-2",
+      "name": "Bending Top arm 2",
+      "filename": "Bending Top arm 2.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 33.2,
+        "elbow_left_median": 123.43,
+        "elbow_right_median": 169.965,
+        "rotation_range": 22.462328041689396
+      }
+    },
+    {
+      "id": "arm-3",
+      "name": "Bending Top arm 3",
+      "filename": "Bending Top arm 3.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 32.8,
+        "elbow_left_median": 119.18,
+        "elbow_right_median": 171.565,
+        "rotation_range": 18.229192784691442
+      }
+    },
+    {
+      "id": "arm-4",
+      "name": "Bending Top arm 4",
+      "filename": "Bending Top arm 4.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 42.0,
+        "elbow_left_median": 122.97999999999999,
+        "elbow_right_median": 172.235,
+        "rotation_range": 20.517325292431714
+      }
+    },
+    {
+      "id": "arm-5",
+      "name": "Bending Top arm 5",
+      "filename": "Bending Top arm 5.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 37.0,
+        "elbow_left_median": 126.68,
+        "elbow_right_median": 173.49,
+        "rotation_range": 20.897512042802518
+      }
+    },
+    {
+      "id": "arm-6",
+      "name": "Bending Top arm 6",
+      "filename": "Bending Top arm 6.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 0.95,
+        "frames_analyzed": 100,
+        "frames_detected": 95,
+        "duration": 41.2,
+        "elbow_left_median": 121.67,
+        "elbow_right_median": 172.81,
+        "rotation_range": 24.69856843035212
+      }
+    },
+    {
+      "id": "arm-7",
+      "name": "Bending Top arm 7",
+      "filename": "Bending Top arm 7.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 0.99,
+        "frames_analyzed": 100,
+        "frames_detected": 99,
+        "duration": 37.8,
+        "elbow_left_median": 120.53,
+        "elbow_right_median": 170.89,
+        "rotation_range": 21.860829190332435
+      }
+    },
+    {
+      "id": "arm-8",
+      "name": "Bending Top arm 8",
+      "filename": "Bending Top arm 8.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 41.6,
+        "elbow_left_median": 116.275,
+        "elbow_right_median": 172.79000000000002,
+        "rotation_range": 18.64236051579569
+      }
+    },
+    {
+      "id": "arm-9",
+      "name": "Bending Top arm 9",
+      "filename": "Bending Top arm 9.mov",
+      "category": "arm",
+      "label": "Bending top arm",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 41.0,
+        "elbow_left_median": 126.47,
+        "elbow_right_median": 170.89499999999998,
+        "rotation_range": 21.941850142680856
+      }
+    },
+    {
+      "id": "good-1",
+      "name": "Good technique 1",
+      "filename": "Good technique 1.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 33.2,
+        "elbow_left_median": 128.875,
+        "elbow_right_median": 169.13,
+        "rotation_range": 23.8910958707041
+      }
+    },
+    {
+      "id": "good-10",
+      "name": "Good technique 10",
+      "filename": "Good technique 10.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 33.6,
+        "elbow_left_median": 125.62,
+        "elbow_right_median": 172.245,
+        "rotation_range": 21.940376987011245
+      }
+    },
+    {
+      "id": "good-2",
+      "name": "Good technique 2",
+      "filename": "Good technique 2.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 0.96,
+        "frames_analyzed": 100,
+        "frames_detected": 96,
+        "duration": 32.0,
+        "elbow_left_median": 129.73000000000002,
+        "elbow_right_median": 170.75,
+        "rotation_range": 22.321618264019527
+      }
+    },
+    {
+      "id": "good-3",
+      "name": "Good technique 3",
+      "filename": "Good technique 3.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 33.2,
+        "elbow_left_median": 132.215,
+        "elbow_right_median": 170.71499999999997,
+        "rotation_range": 20.308255282111688
+      }
+    },
+    {
+      "id": "good-4",
+      "name": "Good technique 4",
+      "filename": "Good technique 4.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 36.6,
+        "elbow_left_median": 126.0,
+        "elbow_right_median": 168.845,
+        "rotation_range": 21.67986652630551
+      }
+    },
+    {
+      "id": "good-5",
+      "name": "Good technique 5",
+      "filename": "Good technique 5.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 0.98,
+        "frames_analyzed": 100,
+        "frames_detected": 98,
+        "duration": 37.2,
+        "elbow_left_median": 130.185,
+        "elbow_right_median": 169.525,
+        "rotation_range": 22.19392627520003
+      }
+    },
+    {
+      "id": "good-6",
+      "name": "Good technique 6",
+      "filename": "Good technique 6.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 56.2,
+        "elbow_left_median": 130.365,
+        "elbow_right_median": 168.92000000000002,
+        "rotation_range": 21.283562109074623
+      }
+    },
+    {
+      "id": "good-7",
+      "name": "Good technique 7",
+      "filename": "Good technique 7.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 0.98,
+        "frames_analyzed": 100,
+        "frames_detected": 98,
+        "duration": 31.4,
+        "elbow_left_median": 127.28999999999999,
+        "elbow_right_median": 169.195,
+        "rotation_range": 22.302076061288993
+      }
+    },
+    {
+      "id": "good-8",
+      "name": "Good technique 8",
+      "filename": "Good technique 8.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 36.0,
+        "elbow_left_median": 124.595,
+        "elbow_right_median": 170.58499999999998,
+        "rotation_range": 21.6316884207019
+      }
+    },
+    {
+      "id": "good-9",
+      "name": "Good technique 9",
+      "filename": "Good technique 9.mov",
+      "category": "good",
+      "label": "Good technique",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 38.4,
+        "elbow_left_median": 123.42,
+        "elbow_right_median": 171.54500000000002,
+        "rotation_range": 21.027601366234784
+      }
+    },
+    {
+      "id": "rotation-1",
+      "name": "Limited Rotation 1",
+      "filename": "Limited Rotation 1.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 0.99,
+        "frames_analyzed": 100,
+        "frames_detected": 99,
+        "duration": 31.6,
+        "elbow_left_median": 121.78,
+        "elbow_right_median": 172.32,
+        "rotation_range": 18.767273556681655
+      }
+    },
+    {
+      "id": "rotation-10",
+      "name": "Limited Rotation 10",
+      "filename": "Limited Rotation 10.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 0.91,
+        "frames_analyzed": 100,
+        "frames_detected": 91,
+        "duration": 40.6,
+        "elbow_left_median": 122.44,
+        "elbow_right_median": 174.17,
+        "rotation_range": 17.817505295251408
+      }
+    },
+    {
+      "id": "rotation-2",
+      "name": "Limited Rotation 2",
+      "filename": "Limited Rotation 2.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 28.8,
+        "elbow_left_median": 126.41499999999999,
+        "elbow_right_median": 171.45,
+        "rotation_range": 20.36173651154686
+      }
+    },
+    {
+      "id": "rotation-3",
+      "name": "Limited Rotation 3",
+      "filename": "Limited Rotation 3.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 31.2,
+        "elbow_left_median": 124.485,
+        "elbow_right_median": 172.94,
+        "rotation_range": 17.6168316018178
+      }
+    },
+    {
+      "id": "rotation-4",
+      "name": "Limited Rotation 4",
+      "filename": "Limited Rotation 4.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 31.8,
+        "elbow_left_median": 125.1,
+        "elbow_right_median": 172.5,
+        "rotation_range": 17.777273285285766
+      }
+    },
+    {
+      "id": "rotation-5",
+      "name": "Limited Rotation 5",
+      "filename": "Limited Rotation 5.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 28.0,
+        "elbow_left_median": 123.495,
+        "elbow_right_median": 171.17000000000002,
+        "rotation_range": 17.78823871309436
+      }
+    },
+    {
+      "id": "rotation-6",
+      "name": "Limited Rotation 6",
+      "filename": "Limited Rotation 6.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 0.97,
+        "frames_analyzed": 100,
+        "frames_detected": 97,
+        "duration": 39.0,
+        "elbow_left_median": 120.81,
+        "elbow_right_median": 172.46,
+        "rotation_range": 17.948072559127528
+      }
+    },
+    {
+      "id": "rotation-7",
+      "name": "Limited Rotation 7",
+      "filename": "Limited Rotation 7.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 0.98,
+        "frames_analyzed": 100,
+        "frames_detected": 98,
+        "duration": 42.0,
+        "elbow_left_median": 127.575,
+        "elbow_right_median": 172.315,
+        "rotation_range": 18.858260455291248
+      }
+    },
+    {
+      "id": "rotation-8",
+      "name": "Limited Rotation 8",
+      "filename": "Limited Rotation 8.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 31.2,
+        "elbow_left_median": 121.28999999999999,
+        "elbow_right_median": 174.35500000000002,
+        "rotation_range": 16.56547897567979
+      }
+    },
+    {
+      "id": "rotation-9",
+      "name": "Limited Rotation 9",
+      "filename": "Limited Rotation 9.mov",
+      "category": "rotation",
+      "label": "Limited rotation",
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 46.6,
+        "elbow_left_median": 120.47999999999999,
+        "elbow_right_median": 174.765,
+        "rotation_range": 16.25956638927204
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: stroke-technique
+    runtime: docker
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: INCLUDE_REFERENCE_MEDIA
+        value: "0"
+      - key: SECURE_COOKIES
+        value: "1"

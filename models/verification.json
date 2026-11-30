@@ -1,0 +1,203 @@
+{
+  "blank_video": {
+    "passed": true,
+    "frames_analyzed": 29,
+    "frames_detected": 0,
+    "coverage": 0.0,
+    "duration": 6.0,
+    "elapsed_seconds": 9.581
+  },
+  "reference_consistency": {
+    "passed": true,
+    "clips": 30,
+    "checks": [
+      {
+        "id": "arm-1",
+        "predicted": "good",
+        "status": "review",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-10",
+        "predicted": "arm",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-2",
+        "predicted": "arm",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-3",
+        "predicted": "arm",
+        "status": "review",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-4",
+        "predicted": "arm",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-5",
+        "predicted": "arm",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-6",
+        "predicted": "arm",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-7",
+        "predicted": "arm",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-8",
+        "predicted": "arm",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "arm-9",
+        "predicted": "arm",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-1",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-10",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-2",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-3",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-4",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-5",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-6",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-7",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-8",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "good-9",
+        "predicted": "good",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-1",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-10",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-2",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-3",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-4",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-5",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-6",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-7",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-8",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      },
+      {
+        "id": "rotation-9",
+        "predicted": "rotation",
+        "status": "suggestion",
+        "self_reference_excluded": true
+      }
+    ]
+  },
+  "bundled_derivative_exclusion": {
+    "passed": true,
+    "formats": [
+      "previews",
+      "proxies"
+    ]
+  }
+}

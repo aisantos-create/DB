@@ -1,0 +1,116 @@
+{
+  "references": [
+    {
+      "id": "good-1",
+      "prediction": {
+        "label": "Good technique",
+        "category": "good",
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips. This reference clip was excluded from its own comparison.",
+        "scores": [
+          {
+            "label": "Good technique",
+            "category": "good",
+            "score": 1.0
+          },
+          {
+            "label": "Limited rotation",
+            "category": "rotation",
+            "score": 0.0
+          },
+          {
+            "label": "Bending top arm",
+            "category": "arm",
+            "score": 0.0
+          }
+        ]
+      },
+      "metrics": {
+        "coverage": 1.0,
+        "frames_analyzed": 100,
+        "frames_detected": 100,
+        "duration": 33.2,
+        "elbow_left_median": 128.875,
+        "elbow_right_median": 169.13,
+        "rotation_range": 23.8910958707041
+      }
+    },
+    {
+      "id": "rotation-1",
+      "prediction": {
+        "label": "Limited rotation",
+        "category": "rotation",
+        "status": "suggestion",
+        "reason": "Closest pose-pattern match among the labeled examples. Confirm with the reference clips. This reference clip was excluded from its own comparison.",
+        "scores": [
+          {
+            "label": "Good technique",
+            "category": "good",
+            "score": 0.0
+          },
+          {
+            "label": "Limited rotation",
+            "category": "rotation",
+            "score": 1.0
+          },
+          {
+            "label": "Bending top arm",
+            "category": "arm",
+            "score": 0.0
+          }
+        ]
+      },
+      "metrics": {
+        "coverage": 0.99,
+        "frames_analyzed": 100,
+        "frames_detected": 99,
+        "duration": 31.6,
+        "elbow_left_median": 121.78,
+        "elbow_right_median": 172.32,
+        "rotation_range": 18.767273556681655
+      }
+    },
+    {
+      "id": "arm-1",
+      "prediction": {
+        "label": "Good technique",
+        "category": "good",
+        "status": "review",
+        "reason": "This movement is unlike the reference clips. A coach should review it before accepting a category. This reference clip was excluded from its own comparison.",
+        "scores": [
+          {
+            "label": "Good technique",
+            "category": "good",
+            "score": 0.8051020858053785
+          },
+          {
+            "label": "Limited rotation",
+            "category": "rotation",
+            "score": 0.0
+          },
+          {
+            "label": "Bending top arm",
+            "category": "arm",
+            "score": 0.19489791419462146
+          }
+        ]
+      },
+      "metrics": {
+        "coverage": 0.89,
+        "frames_analyzed": 100,
+        "frames_detected": 89,
+        "duration": 39.0,
+        "elbow_left_median": 130.21,
+        "elbow_right_median": 167.59,
+        "rotation_range": 21.54992032441254
+      }
+    }
+  ],
+  "checks": [
+    "All three reference categories complete; each excludes itself; video seeking serves byte ranges",
+    "Real renamed MOV upload analyzed, self-reference excluded, H264 playback generated, second browser denied access",
+    "Newly encoded excerpt exercises uncached human-pose extraction and prediction through upload API; execution test only, not independent accuracy evidence",
+    "Real blank-video upload returns Unable to assess with no class scores",
+    "Corrupt video reports a failed job instead of a classification"
+  ]
+}
